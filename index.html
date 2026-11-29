@@ -1,13 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=autobad.html">
-    <link rel="canonical" href="autobad.html">
-    <title>AutoBäad — Redirecting…</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arc Badlands Compute LLC</title>
+  <meta name="description" content="Arc Badlands Compute LLC. GPU compute and hardware, Hazen, North Dakota. Site under construction.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #07070f;
+      --bg2: #0d0d1a;
+      --bg3: #12121f;
+      --text: #e8e6d9;
+      --text-dim: #8a8880;
+      --text-dimmer: #4a4840;
+      --amber: #f59e0b;
+      --amber-dim: #92600a;
+      --teal: #0fd9b4;
+      --teal-dim: #0a6b58;
+      --border: rgba(245, 158, 11, 0.15);
+      --border-teal: rgba(15, 217, 180, 0.15);
+      --display: 'Bebas Neue', sans-serif;
+      --mono: 'DM Mono', monospace;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f5ee;
+        --bg2: #efece1;
+        --bg3: #e6e2d3;
+        --text: #1d1c17;
+        --text-dim: #55524a;
+        --text-dimmer: #7a766b;
+        --amber: #92600a;
+        --amber-dim: #b97a10;
+        --teal: #0a6b58;
+        --teal-dim: #0fd9b4;
+        --border: rgba(146, 96, 10, 0.25);
+        --border-teal: rgba(10, 107, 88, 0.25);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--mono);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px;
+      width: 100%;
+    }
+    .label {
+      color: var(--teal);
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+    h1 {
+      font-family: var(--display);
+      font-weight: normal;
+      font-size: clamp(2.6rem, 9vw, 4.5rem);
+      letter-spacing: 0.03em;
+      line-height: 1;
+      margin: 0 0 16px;
+      color: var(--amber);
+    }
+    p { margin: 0 0 16px; color: var(--text-dim); }
+    .card {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 20px;
+      margin-top: 24px;
+    }
+    a { color: var(--teal); }
+    a:hover { color: var(--amber); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-dimmer);
+    }
+    footer a { margin: 0 8px; }
+  </style>
 </head>
 <body>
-    <p>Redirecting to <a href="autobad.html">AutoBäad — Vehicle Liquidation</a>…</p>
-    <script>window.location.replace('autobad.html');</script>
+  <main>
+    <p class="label">Hazen, North Dakota</p>
+    <h1>Arc Badlands Compute</h1>
+    <p>GPU compute and hardware.</p>
+    <div class="card">
+      <p>This site is being rebuilt. For inquiries, email <a href="mailto:kenyon@arcbadlands.com">kenyon@arcbadlands.com</a>.</p>
+    </div>
+  </main>
+  <footer>
+    <span>&copy; 2026 Arc Badlands Compute LLC</span><br>
+    <a href="privacy-policy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="sms-consent.html">SMS consent</a>
+  </footer>
 </body>
 </html>
